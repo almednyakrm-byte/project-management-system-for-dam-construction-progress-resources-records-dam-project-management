@@ -1,0 +1,37 @@
+{
+  "project_name": "نظام إدارة مشاريع بناء السدود",
+  "project_type": "project_management",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "مشاريع",
+    "موارد",
+    "سجلات"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_projects",
+    "project_details",
+    "resource_management",
+    "record_management"
+  ],
+  "permissions": {
+    "guest": [
+      "index",
+      "login"
+    ],
+    "user": [
+      "index",
+      "list_projects",
+      "project_details"
+    ],
+    "admin": [
+      "index",
+      "list_projects",
+      "project_details",
+      "resource_management",
+      "record_management"
+    ]
+  }
+}
